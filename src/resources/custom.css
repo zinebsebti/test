@@ -44,3 +44,14 @@
   background: rgba(187, 9, 85, 0.1) !important;
   border-color: rgba(187, 9, 85, 0.3) !important;
 }
+
+/* Progress line responsive visibility */
+.progress-line {
+  display: none;
+}
+
+@media (min-width: 1024px) {
+  .progress-line {
+    display: block !important;
+  }
+}

@@ -62,28 +62,28 @@ export function DigitalizationShowcase() {
   const workflow: WorkflowStep[] = [
     {
       step: 1,
-      icon: "document",
+      icon: "upload",
       title: "Collecte",
       description: "Réception de vos documents",
       detail: "Nous récupérons vos documents physiques ou numériques de manière sécurisée",
     },
     {
       step: 2,
-      icon: "eye",
+      icon: "refresh",
       title: "Numérisation",
       description: "Conversion intelligente",
       detail: "Notre technologie OCR multilingue convertit vos documents avec une précision exceptionnelle",
     },
     {
       step: 3,
-      icon: "grid",
+      icon: "layers",
       title: "Structuration",
       description: "Organisation des données",
       detail: "L'IA analyse et structure vos données pour une meilleure accessibilité",
     },
     {
       step: 4,
-      icon: "globe",
+      icon: "checkCircle",
       title: "Intégration",
       description: "Déploiement dans votre système",
       detail: "Intégration complète dans votre écosystème numérique existant",
@@ -215,73 +215,143 @@ export function DigitalizationShowcase() {
 
       {/* Detailed Workflow */}
       <RevealFx translateY="20" delay={0.4}>
-        <Column gap="24">
-          <Heading variant="body-strong-l" horizontal="center">
-            Notre Processus de Digitalisation en 4 Étapes
-          </Heading>
+        <Column gap="48" paddingY="48">
+          <Column horizontal="center" gap="24">
+            <Heading variant="display-strong-m" horizontal="center">
+              Notre Processus de Digitalisation en 4 Étapes
+            </Heading>
+            <Flex width="32" height="1" background="brand-strong" />
+          </Column>
 
-          <Grid columns="4" tabletColumns="2" mobileColumns="1" gap="16">
-            {workflow.map((step, index) => (
-              <RevealFx key={step.step} translateY="20" delay={0.6 + index * 0.1}>
-                <Card padding="24" border="neutral-medium" background="surface" hover>
-                  <Column gap="16" horizontal="center">
-                    <Flex
-                      width="48"
-                      height="48"
-                      background="brand-strong"
-                      radius="full"
-                      horizontal="center"
-                      vertical="center"
-                    >
-                      <Icon name={step.icon as any} size="20" onBackground="on-brand" />
-                    </Flex>
-                    
-                    <Badge background="brand-solid" paddingX="8" paddingY="4">
-                      {step.step}
-                    </Badge>
-                    
-                    <Column gap="8" horizontal="center">
-                      <Heading variant="body-strong-m" horizontal="center">
-                        {step.title}
-                      </Heading>
-                      <Text variant="body-default-s" onBackground="neutral-weak" horizontal="center">
-                        {step.description}
-                      </Text>
-                      <Text variant="body-default-xs" onBackground="neutral-weak" horizontal="center">
-                        {step.detail}
-                      </Text>
+          <div style={{ position: "relative" }}>
+            {/* Progress line - desktop only */}
+            <div 
+              className="progress-line"
+              style={{
+                position: "absolute",
+                top: "50%",
+                left: "0",
+                right: "0",
+                height: "4px",
+                backgroundColor: "rgba(255,255,255,0.1)",
+                transform: "translateY(-50%)",
+                zIndex: 0
+              }}
+            />
+            <motion.div
+              className="progress-line"
+              style={{
+                position: "absolute",
+                top: "50%",
+                left: "0",
+                height: "4px",
+                background: "linear-gradient(90deg, #bb1414 0%, #7828c7 100%)",
+                transform: "translateY(-50%)",
+                zIndex: 1
+              }}
+              initial={{ width: "0%" }}
+              whileInView={{ width: "100%" }}
+              viewport={{ once: true }}
+              transition={{ duration: 2, delay: 0.5 }}
+            />
+
+            <Grid columns="4" tabletColumns="2" mobileColumns="1" gap="24">
+              {workflow.map((step, index) => (
+                <motion.div
+                  key={step.step}
+                  style={{ position: "relative", zIndex: 10 }}
+                  initial={{ opacity: 0, y: 30 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true }}
+                  transition={{ duration: 0.6, delay: index * 0.2 }}
+                >
+                  <Card padding="24" border="neutral-medium" background="surface" hover style={{ position: "relative" }}>
+                    <Column gap="16" horizontal="center">
+                      <motion.div
+                        style={{
+                          width: "64px",
+                          height: "64px",
+                          background: "linear-gradient(90deg, #bb1414 0%, #7828c7 100%)",
+                          borderRadius: "50%",
+                          display: "flex",
+                          alignItems: "center",
+                          justifyContent: "center",
+                        }}
+                        whileHover={{ scale: 1.1, rotate: 5 }}
+                        transition={{ duration: 0.3 }}
+                      >
+                        <Icon name={step.icon as any} size="28" style={{ color: 'white' }} />
+                      </motion.div>
+                      
+                      <div
+                        style={{
+                          width: "32px",
+                          height: "32px",
+                          background: "linear-gradient(90deg, #bb1414 0%, #7828c7 100%)",
+                          borderRadius: "50%",
+                          display: "flex",
+                          alignItems: "center",
+                          justifyContent: "center",
+                          color: "white",
+                          fontWeight: "bold",
+                          fontSize: "14px"
+                        }}
+                      >
+                        {step.step}
+                      </div>
+                      
+                      <Column gap="8" horizontal="center">
+                        <Heading variant="body-strong-m" horizontal="center">
+                          {step.title}
+                        </Heading>
+                        <Text variant="body-default-s" onBackground="neutral-weak" horizontal="center">
+                          {step.description}
+                        </Text>
+                        <Text variant="body-default-xs" onBackground="neutral-weak" horizontal="center">
+                          {step.detail}
+                        </Text>
+                      </Column>
                     </Column>
-                  </Column>
-                </Card>
-              </RevealFx>
-            ))}
-          </Grid>
+                  </Card>
+                </motion.div>
+              ))}
+            </Grid>
+          </div>
         </Column>
       </RevealFx>
 
       {/* Benefits Summary */}
       <RevealFx translateY="20" delay={0.8}>
-        <Card padding="32" border="brand-medium" background="brand-alpha-weak">
-          <Column gap="24">
-            <Heading variant="body-strong-l" horizontal="center">
-              Résultats Garantis
-            </Heading>
-            
-            <Grid columns="3" gap="16">
-              {benefits.map((benefit, index) => (
-                <Column key={index} gap="12" horizontal="center">
-                  <Icon name={benefit.icon as any} size="24" onBackground="brand-strong" />
-                  <Text variant="display-strong-s" onBackground="brand-strong">
-                    {benefit.metric}
-                  </Text>
-                  <Text variant="body-default-s" onBackground="neutral-weak" horizontal="center">
-                    {benefit.description}
-                  </Text>
-                </Column>
-              ))}
-            </Grid>
-          </Column>
-        </Card>
+        <div style={{ padding: "64px 0", display: "flex", justifyContent: "center", width: "100%" }}>
+          <Card 
+            padding="48" 
+            border="brand-medium" 
+            background="brand-alpha-weak"
+            style={{ width: "85%", maxWidth: "1400px" }}
+          >
+              <Column gap="32" horizontal="center">
+                <Flex fillWidth horizontal="center">
+                  <Heading variant="display-strong-m" style={{ textAlign: "center" }}>
+                    Résultats Garantis
+                  </Heading>
+                </Flex>
+                
+                <Grid columns="3" gap="24">
+                  {benefits.map((benefit, index) => (
+                    <Column key={index} gap="16" horizontal="center">
+                      <Icon name={benefit.icon as any} size="32" onBackground="brand-strong" />
+                      <Text variant="display-strong-m" onBackground="brand-strong">
+                        {benefit.metric}
+                      </Text>
+                      <Text variant="body-default-m" onBackground="neutral-weak" horizontal="center">
+                        {benefit.description}
+                      </Text>
+                    </Column>
+                  ))}
+                </Grid>
+              </Column>
+            </Card>
+        </div>
       </RevealFx>
     </Column>
   );
