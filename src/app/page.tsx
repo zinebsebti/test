@@ -127,10 +127,6 @@ export default function Home() {
         </Column>
       </Column>
 
-      <RevealFx translateY="16" delay={0.6}>
-        <Projects range={[1, 1]} />
-      </RevealFx>
-
       {/* Digitalization Showcase */}
       <RevealFx translateY="20" delay={0.7}>
         <DigitalizationShowcase />
@@ -188,8 +184,20 @@ export default function Home() {
         </RevealFx>
       )}
 
-      <RevealFx translateY="20" delay={1.4}>
-        <Projects range={[2]} />
+      {/* Projects Section */}
+      <RevealFx translateY="20" delay={1.2}>
+        <Column gap="24" paddingY="32">
+          <Column horizontal="center" gap="16">
+            <Heading variant="display-strong-xs" wrap="balance">
+              Nos Projets
+            </Heading>
+            <Flex width="24" height="1" background="brand-strong" />
+            <Text variant="body-default-l" onBackground="neutral-weak" horizontal="center">
+              Découvrez nos réalisations en transformation numérique et automatisation des processus.
+            </Text>
+          </Column>
+          <Projects />
+        </Column>
       </RevealFx>
 
       {/* Business Workflow */}
