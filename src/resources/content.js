@@ -1,24 +1,24 @@
 import { Logo } from "@once-ui-system/core";
 
 const person = {
-  firstName: "Zineb",
-  lastName: "Sebti",
+  firstName: "Digital Data",
+  lastName: "Service",
   get name() {
     return `${this.firstName} ${this.lastName}`;
   },
-  role: "Business Data Analyst Intern",
-  avatar: "/images/avatar.jpg", // LinkedIn profile picture
-  email: "example@gmail.com",
-  languages: ["English", "Bahasa"], // optional: Leave the array empty if you don't want to display languages
+  role: "Solutions d'Automatisation des Processus Métier",
+  avatar: "/images/dds-logo.png", // DDS Company logo
+  email: "contact@digitaldataservice.ma",
+  languages: ["French", "English", "Arabic"], // optional: Leave the array empty if you don't want to display languages
 };
 
 const newsletter = {
   display: true,
-  title: <>Subscribe to {person.firstName}'s Newsletter</>,
+  title: <>Restez Informé des Dernières Innovations</>,
   description: (
     <>
-      I occasionally write about design, technology, and share thoughts on the intersection of
-      creativity and engineering.
+      Recevez nos insights sur l'automatisation des processus métier, les stratégies de transformation numérique, et 
+      les solutions de workflow innovantes pour les entreprises modernes.
     </>
   ),
 };
@@ -53,17 +53,17 @@ const home = {
   image: "/images/og/home.jpg",
   label: "Home",
   title: `${person.name}'s Portfolio`,
-  description: `Portfolio website showcasing my work as a ${person.role}`,
-  headline: <>Internship at BRP</>,
+  description: `Portfolio website showcasing my expertise in business process automation and digital transformation`,
+  headline: <>Booster votre carrière, digitaliser votre entreprise</>,
   featured: {
     display: true,
-    title: <>Recent project: <strong className="ml-4">Once UI</strong></>,
-    href: "/work/building-once-ui-a-customizable-design-system",
+    title: <>#MarocDigital2030</>,
+    href: "/work/automate-design-handovers-with-a-figma-to-code-pipeline",
   },
   subline: (
     <>
-      I'm Zineb, a design engineer at <Logo icon="/trademarks/wordmark-dark.svg" style={{ display: "inline-flex", top: "0.25em", marginLeft: "-0.25em" }}/>, where I craft intuitive
-      <br /> user experiences. After hours, I build my own projects.
+      Rejoignez l'élan #MarocDigital2030 avec un partenaire technologique de confiance pour automatiser vos
+      <br /> processus métier et transformer votre entreprise.
     </>
   ),
 };
@@ -89,7 +89,7 @@ const about = {
     title: "Introduction",
     description: (
       <>
-        Zineb is a Jakarta-based design engineer with a passion for transforming complex challenges into simple, elegant design solutions. Her work spans digital interfaces, interactive experiences, and the convergence of design and technology.
+        Zineb is a Casablanca-based business process automation specialist with expertise in transforming traditional business workflows into intelligent, automated solutions. Her work focuses on digital transformation, OCR technology, and workflow optimization across various industries including banking, healthcare, and legal sectors.
       </>
     ),
   },
@@ -98,41 +98,37 @@ const about = {
     title: "Work Experience",
     experiences: [
       {
-        company: "FLY",
+        company: "Digital Data Service",
         timeframe: "2022 - Present",
-        role: "Senior Design Engineer",
+        role: "Senior Business Process Automation Specialist",
         achievements: [
           <>
-            Redesigned the UI/UX for the FLY platform, resulting in a 20% increase in user
-            engagement and 30% faster load times.
+            Implemented intelligent OCR solutions across banking sector, reducing document processing time by 95% and achieving 99.9% accuracy rates for KYC and contract processing.
           </>,
           <>
-            Spearheaded the integration of AI tools into design workflows, enabling designers to
-            iterate 50% faster.
+            Developed automated workflow systems for healthcare institutions, enabling 24/7 medical document processing and seamless HIS integration with complete patient portal access.
           </>,
         ],
         images: [
           // optional: leave the array empty if you don't want to display images
           {
             src: "/images/projects/project-01/cover-01.jpg",
-            alt: "Once UI Project",
+            alt: "Business Automation Project",
             width: 16,
             height: 9,
           },
         ],
       },
       {
-        company: "Creativ3",
-        timeframe: "2018 - 2022",
-        role: "Lead Designer",
+        company: "MarocDigital Initiative",
+        timeframe: "2020 - 2022",
+        role: "Digital Transformation Consultant",
         achievements: [
           <>
-            Developed a design system that unified the brand across multiple platforms, improving
-            design consistency by 40%.
+            Led digital transformation projects for legal sector, implementing automated contract analysis and compliance verification systems that streamlined case management processes.
           </>,
           <>
-            Led a cross-functional team to launch a new product line, contributing to a 15% increase
-            in overall company revenue.
+            Designed and deployed multi-sector workflow solutions serving education, finance, and healthcare industries, contributing to Morocco's digital transformation goals.
           </>,
         ],
         images: [],
@@ -144,12 +140,12 @@ const about = {
     title: "Studies",
     institutions: [
       {
-        name: "University of Jakarta",
-        description: <>Studied software engineering.</>,
+        name: "École Nationale des Sciences Appliquées (ENSA)",
+        description: <>Studied business intelligence and data analytics with specialization in process automation.</>,
       },
       {
-        name: "Build the Future",
-        description: <>Studied online marketing and personal branding.</>,
+        name: "Morocco Digital Transformation Institute",
+        description: <>Advanced certification in OCR technology, workflow automation, and multi-sector digital solutions.</>,
       },
     ],
   },
@@ -158,32 +154,32 @@ const about = {
     title: "Technical skills",
     skills: [
       {
-        title: "Figma",
-        description: <>Able to prototype in Figma with Once UI with unnatural speed.</>,
+        title: "Intelligent OCR & Document Processing",
+        description: <>Expert in multi-language OCR systems with 99.9% precision for banking, healthcare, and legal document automation.</>,
         // optional: leave the array empty if you don't want to display images
         images: [
           {
             src: "/images/projects/project-01/cover-02.jpg",
-            alt: "Project image",
+            alt: "OCR Processing System",
             width: 16,
             height: 9,
           },
           {
             src: "/images/projects/project-01/cover-03.jpg",
-            alt: "Project image",
+            alt: "Document Automation",
             width: 16,
             height: 9,
           },
         ],
       },
       {
-        title: "Next.js",
-        description: <>Building next gen apps with Next.js + Once UI + Supabase.</>,
+        title: "Workflow Automation & AI Integration",
+        description: <>Building intelligent workflow systems with seamless integration across Core Banking, HIS, and Case Management platforms.</>,
         // optional: leave the array empty if you don't want to display images
         images: [
           {
             src: "/images/projects/project-01/cover-04.jpg",
-            alt: "Project image",
+            alt: "Workflow Automation System",
             width: 16,
             height: 9,
           },
@@ -196,8 +192,8 @@ const about = {
 const blog = {
   path: "/blog",
   label: "Blog",
-  title: "Writing about design and tech...",
-  description: `Read what ${person.name} has been up to recently`,
+  title: "Writing about automation and digital transformation...",
+  description: `Read what ${person.name} has been up to recently - insights on business process automation, workflow optimization, and digital transformation strategies`,
   // Create new blog posts by adding a new .mdx file to app/blog/posts
   // All posts will be listed on the /blog route
 };
@@ -205,8 +201,8 @@ const blog = {
 const work = {
   path: "/work",
   label: "Work",
-  title: `Projects – ${person.name}`,
-  description: `Design and dev projects by ${person.name}`,
+  title: `Automation Projects – ${person.name}`,
+  description: `Business process automation and digital transformation projects by ${person.name}`,
   // Create new project pages by adding a new .mdx file to app/blog/posts
   // All projects will be listed on the /home and /work routes
 };
