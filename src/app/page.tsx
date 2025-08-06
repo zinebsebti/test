@@ -59,6 +59,11 @@ export default function Home() {
             </Badge>
           </RevealFx>
           )}
+          <RevealFx translateY="2" fillWidth horizontal="start" paddingBottom="8">
+            <Heading wrap="balance" variant="display-strong-xl">
+              Digital Data Service
+            </Heading>
+          </RevealFx>
           <RevealFx translateY="4" fillWidth horizontal="start" paddingBottom="16">
             <Heading wrap="balance" variant="display-strong-l">
               {home.headline}
