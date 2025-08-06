@@ -2,6 +2,7 @@
 
 import React from "react";
 import { Heading, Flex, Text, Column, Card, Icon, Grid, RevealFx, Badge } from "@once-ui-system/core";
+import { motion } from "framer-motion";
 
 interface BeforeAfter {
   before: {
@@ -133,7 +134,7 @@ export function DigitalizationShowcase() {
             {beforeAfter.map((comparison, index) => (
               <Grid key={index} columns="3" tabletColumns="1" mobileColumns="1" gap="16" vertical="center">
                 {/* Before */}
-                <Card padding="24" border="error-medium" background="error-alpha-weak">
+                <Card className="avant-card" padding="24" border="error-medium" background="error-alpha-weak">
                   <Column gap="16">
                     <Flex gap="12" vertical="center">
                       <Icon name={comparison.before.icon as any} size="24" onBackground="error-strong" />
@@ -162,20 +163,25 @@ export function DigitalizationShowcase() {
 
                 {/* Arrow */}
                 <Flex horizontal="center" vertical="center">
-                  <Flex
-                    width="48"
-                    height="48"
-                    background="brand-strong"
-                    radius="full"
-                    horizontal="center"
-                    vertical="center"
+                  <motion.div
+                    style={{
+                      width: "64px",
+                      height: "64px",
+                      background: "linear-gradient(90deg, #bb1414 0%, #7828c7 100%)",
+                      borderRadius: "50%",
+                      display: "flex",
+                      alignItems: "center",
+                      justifyContent: "center",
+                    }}
+                    animate={{ scale: [1, 1.1, 1] }}
+                    transition={{ duration: 2, repeat: Infinity }}
                   >
-                    <Icon name="arrow-right" size="20" onBackground="on-brand" />
-                  </Flex>
+                    <Icon name="arrowRight" size="32" style={{ color: 'white' }} />
+                  </motion.div>
                 </Flex>
 
                 {/* After */}
-                <Card padding="24" border="success-medium" background="success-alpha-weak">
+                <Card className="apres-card" padding="24" border="success-medium" background="success-alpha-weak">
                   <Column gap="16">
                     <Flex gap="12" vertical="center">
                       <Icon name={comparison.after.icon as any} size="24" onBackground="success-strong" />

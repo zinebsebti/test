@@ -33,3 +33,14 @@
   --scheme-accent-600-30: rgba(103,17,161,0.3);
   --scheme-accent-600-50: rgba(103,17,161,0.5);
 }
+
+/* Custom colors for DigitalizationShowcase */
+.avant-card {
+  background: rgba(207, 8, 39, 0.1) !important;
+  border-color: rgba(207, 8, 39, 0.3) !important;
+}
+
+.apres-card {
+  background: rgba(187, 9, 85, 0.1) !important;
+  border-color: rgba(187, 9, 85, 0.3) !important;
+}
