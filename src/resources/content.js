@@ -191,7 +191,7 @@ const about = {
 
 const blog = {
   path: "/blog",
-  label: "Blog",
+  label: "Vision",
   title: "Writing about automation and digital transformation...",
   description: `Read what ${person.name} has been up to recently - insights on business process automation, workflow optimization, and digital transformation strategies`,
   // Create new blog posts by adding a new .mdx file to app/blog/posts
@@ -200,7 +200,7 @@ const blog = {
 
 const work = {
   path: "/work",
-  label: "Work",
+  label: "Projets",
   title: `Automation Projects – ${person.name}`,
   description: `Business process automation and digital transformation projects by ${person.name}`,
   // Create new project pages by adding a new .mdx file to app/blog/posts
