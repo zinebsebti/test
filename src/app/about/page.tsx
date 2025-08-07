@@ -12,20 +12,15 @@ import {
   Meta,
   Schema
 } from "@once-ui-system/core";
-import { baseURL, about, person, social } from "@/resources";
+import { baseURL, about, person, social, culture } from "@/resources";
+// Impact section will use only JSX and Tailwind, no framer-motion
+
+// Impact Section (static, no animation)
+// Place this after the culture section in the render
 import TableOfContents from "@/components/about/TableOfContents";
 import styles from "@/components/about/about.module.scss";
 import React from "react";
 
-export async function generateMetadata() {
-  return Meta.generate({
-    title: about.title,
-    description: about.description,
-    baseURL: baseURL,
-    image: `/api/og/generate?title=${encodeURIComponent(about.title)}`,
-    path: about.path,
-  });
-}
 
 export default function About() {
   const structure = [
@@ -35,9 +30,9 @@ export default function About() {
       items: [],
     },
     {
-      title: about.work.title,
-      display: about.work.display,
-      items: about.work.experiences.map((experience) => experience.company),
+      title: culture.title,
+      display: culture.display,
+      items: culture.experiences.map((experience) => experience.company),
     },
     {
       title: about.studies.title,
@@ -67,7 +62,6 @@ export default function About() {
           position="fixed"
           paddingLeft="24"
           gap="32"
-          hide="s"
         >
           <TableOfContents structure={structure} about={about} />
         </Column>
@@ -176,37 +170,36 @@ export default function About() {
             </Column>
           )}
 
-          {about.work.display && (
+          {culture.display && (
             <>
-              <Heading as="h2" id={about.work.title} variant="display-strong-s" marginBottom="m">
-                {about.work.title}
+              <Heading as="h2" id={culture.title} variant="display-strong-s" marginBottom="m">
+                {culture.title}
               </Heading>
               <Column fillWidth gap="l" marginBottom="40">
-                {about.work.experiences.map((experience, index) => (
-                  <Column key={`${experience.company}-${experience.role}-${index}`} fillWidth>
-                    <Flex fillWidth horizontal="space-between" vertical="end" marginBottom="4">
-                      <Text id={experience.company} variant="heading-strong-l">
-                        {experience.company}
-                      </Text>
-                      <Text variant="heading-default-xs" onBackground="neutral-weak">
-                        {experience.timeframe}
-                      </Text>
-                    </Flex>
-                    <Text variant="body-default-s" onBackground="brand-weak" marginBottom="m">
-                      {experience.role}
+                {culture.experiences.map((experience, expIdx) => (
+                  <Column key={`${experience.company}-${expIdx}`} fillWidth>
+                    <Text id={experience.company} variant="heading-strong-l" marginBottom="4">
+                      {experience.company}
                     </Text>
-                    <Column as="ul" gap="16">
-                      {experience.achievements.map((achievement: JSX.Element, index: number) => (
-                        <Text
-                          as="li"
-                          variant="body-default-m"
-                          key={`${experience.company}-${index}`}
-                        >
-                          {achievement}
+                    {experience.roles.map((role, roleIdx) => (
+                      <Column key={`${experience.company}-role-${roleIdx}`} fillWidth marginBottom="m">
+                        <Text variant="body-default-s" onBackground="brand-weak" marginBottom="xs">
+                          {role.title}
                         </Text>
-                      ))}
-                    </Column>
-                    {experience.images.length > 0 && (
+                        <Column as="ul" gap="16">
+                          {role.achievements.map((achievement: JSX.Element, achIdx: number) => (
+                            <Text
+                              as="li"
+                              variant="body-default-m"
+                              key={`${experience.company}-role-${roleIdx}-ach-${achIdx}`}
+                            >
+                              {achievement}
+                            </Text>
+                          ))}
+                        </Column>
+                      </Column>
+                    ))}
+                    {experience.images && experience.images.length > 0 && (
                       <Flex fillWidth paddingTop="m" paddingLeft="40" gap="12" wrap>
                         {experience.images.map((image, index) => (
                           <Flex
@@ -234,6 +227,17 @@ export default function About() {
                     )}
                   </Column>
                 ))}
+              </Column>
+
+              {/* Impact Section (static, Once UI style) */}
+              <Column as="section" paddingY="40" align="center" gap="m">
+                <Heading as="h2" variant="display-strong-m" marginBottom="m">
+                  L'Impact de nos Valeurs
+                </Heading>
+                <div style={{ width: 96, height: 4, background: 'linear-gradient(to right, #bb1414, #7828c7)', borderRadius: 2, margin: '0 auto 2rem auto' }} />
+                <Text variant="body-default-l" align="center" style={{ maxWidth: 600, margin: '0 auto' }}>
+                  Nos valeurs se traduisent par des actions concrètes et des résultats mesurables pour nos clients et notre communauté.
+                </Text>
               </Column>
             </>
           )}

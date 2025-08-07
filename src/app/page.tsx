@@ -169,21 +169,6 @@ export default function Home() {
         </Column>
       </RevealFx>
 
-      {routes["/blog"] && (
-        <RevealFx translateY="20" delay={1.2}>
-          <Flex fillWidth gap="24">
-            <Flex flex={1} paddingLeft="l" paddingTop="24">
-              <Heading as="h2" variant="display-strong-xs" wrap="balance">
-                Latest insights on automation
-              </Heading>
-            </Flex>
-            <Flex flex={3} paddingX="20">
-              <Posts range={[1, 2]} columns="2" />
-            </Flex>
-          </Flex>
-        </RevealFx>
-      )}
-
       {/* Projects Section */}
       <RevealFx translateY="20" delay={1.2}>
         <Column gap="24" paddingY="32">

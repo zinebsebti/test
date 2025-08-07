@@ -97,29 +97,6 @@ Notre approche unique consiste à unifier plusieurs technologies et services en 
       </>
     ),
   },
-  work: {
-    display: true, // set to false to hide this section
-    title: "Nos Valeurs",
-    experiences: [
-      {
-        company: "Innovation",
-        role: "Nous repoussons constamment les limites technologiques pour offrir des solutions avant-gardistes.",
-        achievements: [
-          <>
-            Notre équipe de recherche et développement travaille en permanence sur les dernières technologies pour anticiper les besoins futurs de nos clients.
-          </>,
-        ],
-      },
-      {
-        company: "Inclusion numérique",
-        role: "Rendre le digital accessible à tous, sans distinction de taille d'entreprise ou de secteur.",
-        achievements: [
-          <>
-    Nous croyons que chaque organisation, quelle que soit sa taille, mérite d'avoir accès aux meilleures technologies pour se développer.          </>,
-        ],
-      },
-    ],
-  },
   studies: {
     display: true, // set to false to hide this section
     title: "Notre Mission",
@@ -130,52 +107,77 @@ Notre approche unique consiste à unifier plusieurs technologies et services en 
       },
     ],
   },
-  work: {
-    display: true, // set to false to hide this section
-    title: "Notre Culture d'Entreprise",
-    experiences: [
-      {
-        company: "Un environnement de travail inspirant",
-        role: "Collaboration et partage",
-        achievements: [
-          <>
-            Nous favorisons un environnement où chacun peut partager ses idées et contribuer à l'innovation collective.
-          </>,
-        ],
-        role: "Formation continue",
-        achievements: [
-          <>
-            Nous investissons dans le développement professionnel de nos équipes pour rester à la pointe de la technologie.
-          </>,
-        ],
-        role: "Équilibre vie professionnelle",
-        achievements: [
-          <>
-            Nous croyons qu'un bon équilibre entre vie professionnelle et personnelle est essentiel à la créativité.
-          </>,
-        ],
-        images: [
-          // optional: leave the array empty if you don't want to display images
-          {
-            src: "/images/projects/project-01/cover-01.jpg",
-            alt: "Business Automation Project",
-            width: 16,
-            height: 9,
-          },
-        ],
-      },
-    ],
-  },
-  studies: {
-    display: true, // set to false to hide this section
-    title: "Notre Mission",
-    institutions: [
-      {
-        name: "Digital Data Service",
-        description: <>est une startup marocaine innovante qui offre une solution intégrée de services numériques adaptés à l'écosystème local. Nous unifions plusieurs solutions en un seul service cohérent et accessible, permettant aux entreprises de toutes tailles de bénéficier d'une transformation numérique complète et personnalisée.</>,
-      },
-    ],
-  },
+};
+
+const culture = {
+  display: true, // set to false to hide this section
+  title: "Notre Culture d'Entreprise",
+  experiences: [
+    {
+      company: "Innovation",
+      roles: [
+        {
+          title: "Nous repoussons constamment les limites technologiques pour offrir des solutions avant-gardistes.",
+          achievements: [
+            <>
+              Notre équipe de recherche et développement travaille en permanence sur les dernières technologies pour anticiper les besoins futurs de nos clients.
+            </>,
+          ],
+        },
+      ],
+    },
+    {
+      company: "Inclusion numérique",
+      roles: [
+        {
+          title: "Rendre le digital accessible à tous, sans distinction de taille d'entreprise ou de secteur.",
+          achievements: [
+            <>
+              Nous croyons que chaque organisation, quelle que soit sa taille, mérite d'avoir accès aux meilleures technologies pour se développer.
+            </>,
+          ],
+        },
+      ],
+    },
+    {
+      company: "Un environnement de travail inspirant",
+      roles: [
+        {
+          title: "Collaboration et partage",
+          achievements: [
+            <>
+              Nous favorisons un environnement où chacun peut partager ses idées et contribuer à l'innovation collective.
+            </>,
+          ],
+        },
+        {
+          title: "Formation continue",
+          achievements: [
+            <>
+              Nous investissons dans le développement professionnel de nos équipes pour rester à la pointe de la technologie.
+            </>,
+          ],
+        },
+        {
+          title: "Équilibre vie professionnelle",
+          achievements: [
+            <>
+              Nous croyons qu'un bon équilibre entre vie professionnelle et personnelle est essentiel à la créativité.
+            </>,
+          ],
+        },
+      ],
+      images: [
+        // optional: leave the array empty if you don't want to display images
+        {
+          src: "/images/projects/project-01/cover-01.jpg",
+          alt: "Business Automation Project",
+          width: 16,
+          height: 9,
+        },
+      ],
+    },
+  ],
 };
 
 const blog = {
@@ -192,8 +194,7 @@ const work = {
   label: "Projets",
   title: `Automation Projects – ${person.name}`,
   description: `Business process automation and digital transformation projects by ${person.name}`,
-  // Create new project pages by adding a new .mdx file to app/blog/posts
-  // All projects will be listed on the /home and /work routes
+  // This is the project listing, not the culture section
 };
 
 const gallery = {
@@ -247,4 +248,4 @@ const gallery = {
   ],
 };
 
-export { person, social, newsletter, home, about, blog, work, gallery };
+export { person, social, newsletter, home, about, blog, work, gallery, culture };

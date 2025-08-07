@@ -45,7 +45,8 @@ export const Footer = () => {
           )}
         </Flex>
       </Flex>
-      <Flex height="80" show="s"></Flex>
+      {/* Responsive spacer for small screens, adjust as needed */}
+      <Flex height="80" style={{ display: 'none' }}></Flex>
     </Flex>
   );
 };

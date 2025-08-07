@@ -62,28 +62,28 @@ export function DigitalizationShowcase() {
   const workflow: WorkflowStep[] = [
     {
       step: 1,
-      icon: "upload",
+      icon: "doc",
       title: "Collecte",
       description: "Réception de vos documents",
       detail: "Nous récupérons vos documents physiques ou numériques de manière sécurisée",
     },
     {
       step: 2,
-      icon: "refresh",
+      icon: "brain",
       title: "Numérisation",
       description: "Conversion intelligente",
       detail: "Notre technologie OCR multilingue convertit vos documents avec une précision exceptionnelle",
     },
     {
       step: 3,
-      icon: "layers",
+      icon: "database",
       title: "Structuration",
       description: "Organisation des données",
       detail: "L'IA analyse et structure vos données pour une meilleure accessibilité",
     },
     {
       step: 4,
-      icon: "checkCircle",
+      icon: "cloud",
       title: "Intégration",
       description: "Déploiement dans votre système",
       detail: "Intégration complète dans votre écosystème numérique existant",
@@ -117,7 +117,7 @@ export function DigitalizationShowcase() {
             Transformation Numérique Intelligente
           </Heading>
           <Flex width="24" height="1" background="brand-strong" />
-          <Text variant="body-default-l" onBackground="neutral-weak" horizontal="center">
+          <Text variant="body-default-l" onBackground="neutral-weak" style={{ textAlign: "center" }}>
             Découvrez comment nous transformons vos processus traditionnels en solutions numériques automatisées
           </Text>
         </Column>
@@ -126,20 +126,20 @@ export function DigitalizationShowcase() {
       {/* Before/After Comparison */}
       <RevealFx translateY="20" delay={0.2}>
         <Column gap="24">
-          <Heading variant="body-strong-l" horizontal="center">
+          <Heading variant="body-strong-l" style={{ textAlign: "center" }}>
             Avant vs Après Digital Data Service
           </Heading>
 
           <Column gap="24">
             {beforeAfter.map((comparison, index) => (
-              <Grid key={index} columns="3" tabletColumns="1" mobileColumns="1" gap="16" vertical="center">
+              <Grid key={index} columns={3} gap="16">
                 {/* Before */}
-                <Card className="avant-card" padding="24" border="error-medium" background="error-alpha-weak">
+                <Card className="avant-card" padding="24" border="accent-medium" background="accent-alpha-weak">
                   <Column gap="16">
                     <Flex gap="12" vertical="center">
-                      <Icon name={comparison.before.icon as any} size="24" onBackground="error-strong" />
+                    <Icon name={comparison.before.icon as any} size="l" onBackground="accent-strong" />
                       <Column gap="4">
-                        <Badge background="error-solid" paddingX="8" paddingY="2">
+                        <Badge background="accent-strong" paddingX="8" paddingY="2">
                           AVANT
                         </Badge>
                         <Heading variant="body-strong-m">{comparison.before.title}</Heading>
@@ -151,8 +151,8 @@ export function DigitalizationShowcase() {
                     <Column gap="8">
                       {comparison.before.problems.map((problem, i) => (
                         <Flex key={i} gap="8" vertical="center">
-                          <Icon name="x" size="12" onBackground="error-strong" />
-                          <Text variant="body-default-s" onBackground="error-strong">
+                          <Icon name="x" size="s" onBackground="accent-strong" />
+                          <Text variant="body-default-s" onBackground="accent-strong">
                             {problem}
                           </Text>
                         </Flex>
@@ -176,7 +176,7 @@ export function DigitalizationShowcase() {
                     animate={{ scale: [1, 1.1, 1] }}
                     transition={{ duration: 2, repeat: Infinity }}
                   >
-                    <Icon name="arrowRight" size="32" style={{ color: 'white' }} />
+                    <Icon name="arrowRight" size="l" style={{ color: 'white' }} />
                   </motion.div>
                 </Flex>
 
@@ -184,9 +184,9 @@ export function DigitalizationShowcase() {
                 <Card className="apres-card" padding="24" border="success-medium" background="success-alpha-weak">
                   <Column gap="16">
                     <Flex gap="12" vertical="center">
-                      <Icon name={comparison.after.icon as any} size="24" onBackground="success-strong" />
+                    <Icon name={comparison.after.icon as any} size="l" onBackground="success-strong" />
                       <Column gap="4">
-                        <Badge background="success-solid" paddingX="8" paddingY="2">
+                        <Badge background="success-strong" paddingX="8" paddingY="2">
                           APRÈS
                         </Badge>
                         <Heading variant="body-strong-m">{comparison.after.title}</Heading>
@@ -198,7 +198,7 @@ export function DigitalizationShowcase() {
                     <Column gap="8">
                       {comparison.after.benefits.map((benefit, i) => (
                         <Flex key={i} gap="8" vertical="center">
-                          <Icon name="arrowRight" size="12" onBackground="success-strong" />
+                          <Icon name="arrowRight" size="s" onBackground="success-strong" />
                           <Text variant="body-default-s" onBackground="success-strong">
                             {benefit}
                           </Text>
@@ -217,7 +217,7 @@ export function DigitalizationShowcase() {
       <RevealFx translateY="20" delay={0.4}>
         <Column gap="48" paddingY="48">
           <Column horizontal="center" gap="24">
-            <Heading variant="display-strong-m" horizontal="center">
+            <Heading variant="display-strong-m" style={{ textAlign: "center" }}>
               Notre Processus de Digitalisation en 4 Étapes
             </Heading>
             <Flex width="32" height="1" background="brand-strong" />
@@ -255,7 +255,7 @@ export function DigitalizationShowcase() {
               transition={{ duration: 2, delay: 0.5 }}
             />
 
-            <Grid columns="4" tabletColumns="2" mobileColumns="1" gap="24">
+            <Grid columns={4} gap="24">
               {workflow.map((step, index) => (
                 <motion.div
                   key={step.step}
@@ -280,7 +280,7 @@ export function DigitalizationShowcase() {
                         whileHover={{ scale: 1.1, rotate: 5 }}
                         transition={{ duration: 0.3 }}
                       >
-                        <Icon name={step.icon as any} size="28" style={{ color: 'white' }} />
+                        <Icon name={step.icon as any} size="l" style={{ color: 'white' }} />
                       </motion.div>
                       
                       <div
@@ -301,13 +301,13 @@ export function DigitalizationShowcase() {
                       </div>
                       
                       <Column gap="8" horizontal="center">
-                        <Heading variant="body-strong-m" horizontal="center">
+                        <Heading variant="body-strong-m" style={{ textAlign: "center" }}>
                           {step.title}
                         </Heading>
-                        <Text variant="body-default-s" onBackground="neutral-weak" horizontal="center">
+                        <Text variant="body-default-s" onBackground="neutral-weak" style={{ textAlign: "center" }}>
                           {step.description}
                         </Text>
-                        <Text variant="body-default-xs" onBackground="neutral-weak" horizontal="center">
+                        <Text variant="body-default-xs" onBackground="neutral-weak" style={{ textAlign: "center" }}>
                           {step.detail}
                         </Text>
                       </Column>
@@ -339,11 +339,11 @@ export function DigitalizationShowcase() {
                 <Grid columns="3" gap="24">
                   {benefits.map((benefit, index) => (
                     <Column key={index} gap="16" horizontal="center">
-                      <Icon name={benefit.icon as any} size="32" onBackground="brand-strong" />
+                      <Icon name={benefit.icon as any} size="l" onBackground="brand-strong" />
                       <Text variant="display-strong-m" onBackground="brand-strong">
                         {benefit.metric}
                       </Text>
-                      <Text variant="body-default-m" onBackground="neutral-weak" horizontal="center">
+                      <Text variant="body-default-m" onBackground="neutral-weak" style={{ textAlign: "center" }}>
                         {benefit.description}
                       </Text>
                     </Column>
