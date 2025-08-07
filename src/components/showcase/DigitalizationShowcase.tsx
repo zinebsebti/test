@@ -265,7 +265,7 @@ export function DigitalizationShowcase() {
                   viewport={{ once: true }}
                   transition={{ duration: 0.6, delay: index * 0.2 }}
                 >
-                  <Card padding="24" border="neutral-medium" background="surface" hover style={{ position: "relative" }}>
+                  <Card padding="24" border="neutral-medium" background="surface" style={{ position: "relative" }}>
                     <Column gap="16" horizontal="center">
                       <motion.div
                         style={{
@@ -322,12 +322,12 @@ export function DigitalizationShowcase() {
 
       {/* Benefits Summary */}
       <RevealFx translateY="20" delay={0.8}>
-        <div style={{ padding: "64px 0", display: "flex", justifyContent: "center", width: "100%" }}>
+        <Flex fillWidth horizontal="center" paddingY="64">
           <Card 
             padding="48" 
             border="brand-medium" 
             background="brand-alpha-weak"
-            style={{ width: "85%", maxWidth: "1400px" }}
+            style={{ width: "90%", maxWidth: "1400px" }}
           >
               <Column gap="32" horizontal="center">
                 <Flex fillWidth horizontal="center">
@@ -351,7 +351,7 @@ export function DigitalizationShowcase() {
                 </Grid>
               </Column>
             </Card>
-        </div>
+        </Flex>
       </RevealFx>
     </Column>
   );

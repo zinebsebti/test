@@ -52,8 +52,8 @@ const home = {
   path: "/",
   image: "/images/og/home.jpg",
   label: "Home",
-  title: `${person.name}'s Portfolio`,
-  description: `Portfolio website showcasing my expertise in business process automation and digital transformation`,
+  title: `${person.name} | Solutions d'Automatisation`,
+  description: `Solutions spécialisées en automatisation des processus métier et transformation numérique`,
   headline: <>Booster votre carrière, digitaliser votre entreprise</>,
   featured: {
     display: true,
@@ -86,27 +86,72 @@ const about = {
   },
   intro: {
     display: true,
-    title: "Introduction",
+    title: "Notre Histoire",
     description: (
       <>
-        Zineb is a Casablanca-based business process automation specialist with expertise in transforming traditional business workflows into intelligent, automated solutions. Her work focuses on digital transformation, OCR technology, and workflow optimization across various industries including banking, healthcare, and legal sectors.
+        Digital Data Service est née de la vision d'entrepreneurs marocains passionnés par la technologie et déterminés à contribuer à la transformation numérique du pays.
+
+Fondée en 2023, notre startup s'est rapidement imposée comme un acteur innovant dans l'écosystème numérique marocain, en proposant des solutions intégrées qui répondent aux défis spécifiques des entreprises locales.
+
+Notre approche unique consiste à unifier plusieurs technologies et services en une solution cohérente et accessible, permettant ainsi aux organisations de toutes tailles de bénéficier des avantages de la transformation numérique.
       </>
     ),
   },
   work: {
     display: true, // set to false to hide this section
-    title: "Work Experience",
+    title: "Nos Valeurs",
     experiences: [
       {
-        company: "Digital Data Service",
-        timeframe: "2022 - Present",
-        role: "Senior Business Process Automation Specialist",
+        company: "Innovation",
+        role: "Nous repoussons constamment les limites technologiques pour offrir des solutions avant-gardistes.",
         achievements: [
           <>
-            Implemented intelligent OCR solutions across banking sector, reducing document processing time by 95% and achieving 99.9% accuracy rates for KYC and contract processing.
+            Notre équipe de recherche et développement travaille en permanence sur les dernières technologies pour anticiper les besoins futurs de nos clients.
           </>,
+        ],
+      },
+      {
+        company: "Inclusion numérique",
+        role: "Rendre le digital accessible à tous, sans distinction de taille d'entreprise ou de secteur.",
+        achievements: [
           <>
-            Developed automated workflow systems for healthcare institutions, enabling 24/7 medical document processing and seamless HIS integration with complete patient portal access.
+    Nous croyons que chaque organisation, quelle que soit sa taille, mérite d'avoir accès aux meilleures technologies pour se développer.          </>,
+        ],
+      },
+    ],
+  },
+  studies: {
+    display: true, // set to false to hide this section
+    title: "Notre Mission",
+    institutions: [
+      {
+        name: "Digital Data Service",
+        description: <>est une startup marocaine innovante qui offre une solution intégrée de services numériques adaptés à l'écosystème local. Nous unifions plusieurs solutions en un seul service cohérent et accessible, permettant aux entreprises de toutes tailles de bénéficier d'une transformation numérique complète et personnalisée.</>,
+      },
+    ],
+  },
+  work: {
+    display: true, // set to false to hide this section
+    title: "Notre Culture d'Entreprise",
+    experiences: [
+      {
+        company: "Un environnement de travail inspirant",
+        role: "Collaboration et partage",
+        achievements: [
+          <>
+            Nous favorisons un environnement où chacun peut partager ses idées et contribuer à l'innovation collective.
+          </>,
+        ],
+        role: "Formation continue",
+        achievements: [
+          <>
+            Nous investissons dans le développement professionnel de nos équipes pour rester à la pointe de la technologie.
+          </>,
+        ],
+        role: "Équilibre vie professionnelle",
+        achievements: [
+          <>
+            Nous croyons qu'un bon équilibre entre vie professionnelle et personnelle est essentiel à la créativité.
           </>,
         ],
         images: [
@@ -119,71 +164,15 @@ const about = {
           },
         ],
       },
-      {
-        company: "MarocDigital Initiative",
-        timeframe: "2020 - 2022",
-        role: "Digital Transformation Consultant",
-        achievements: [
-          <>
-            Led digital transformation projects for legal sector, implementing automated contract analysis and compliance verification systems that streamlined case management processes.
-          </>,
-          <>
-            Designed and deployed multi-sector workflow solutions serving education, finance, and healthcare industries, contributing to Morocco's digital transformation goals.
-          </>,
-        ],
-        images: [],
-      },
     ],
   },
   studies: {
     display: true, // set to false to hide this section
-    title: "Studies",
+    title: "Notre Mission",
     institutions: [
       {
-        name: "École Nationale des Sciences Appliquées (ENSA)",
-        description: <>Studied business intelligence and data analytics with specialization in process automation.</>,
-      },
-      {
-        name: "Morocco Digital Transformation Institute",
-        description: <>Advanced certification in OCR technology, workflow automation, and multi-sector digital solutions.</>,
-      },
-    ],
-  },
-  technical: {
-    display: true, // set to false to hide this section
-    title: "Technical skills",
-    skills: [
-      {
-        title: "Intelligent OCR & Document Processing",
-        description: <>Expert in multi-language OCR systems with 99.9% precision for banking, healthcare, and legal document automation.</>,
-        // optional: leave the array empty if you don't want to display images
-        images: [
-          {
-            src: "/images/projects/project-01/cover-02.jpg",
-            alt: "OCR Processing System",
-            width: 16,
-            height: 9,
-          },
-          {
-            src: "/images/projects/project-01/cover-03.jpg",
-            alt: "Document Automation",
-            width: 16,
-            height: 9,
-          },
-        ],
-      },
-      {
-        title: "Workflow Automation & AI Integration",
-        description: <>Building intelligent workflow systems with seamless integration across Core Banking, HIS, and Case Management platforms.</>,
-        // optional: leave the array empty if you don't want to display images
-        images: [
-          {
-            src: "/images/projects/project-01/cover-04.jpg",
-            alt: "Workflow Automation System",
-            width: 16,
-            height: 9,
-          },
-        ],
+        name: "Digital Data Service",
+        description: <>est une startup marocaine innovante qui offre une solution intégrée de services numériques adaptés à l'écosystème local. Nous unifions plusieurs solutions en un seul service cohérent et accessible, permettant aux entreprises de toutes tailles de bénéficier d'une transformation numérique complète et personnalisée.</>,
       },
     ],
   },

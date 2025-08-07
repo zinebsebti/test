@@ -171,7 +171,7 @@ export default function Home() {
 
       {routes["/blog"] && (
         <RevealFx translateY="20" delay={1.2}>
-          <Flex fillWidth gap="24" mobileDirection="column">
+          <Flex fillWidth gap="24">
             <Flex flex={1} paddingLeft="l" paddingTop="24">
               <Heading as="h2" variant="display-strong-xs" wrap="balance">
                 Latest insights on automation
