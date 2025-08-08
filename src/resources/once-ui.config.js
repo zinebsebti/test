@@ -8,7 +8,7 @@ const routes = {
   "/about": true,
   "/work": true,
   "/Vision": true,
-  "/gallery": true,
+  "/contact": true,
 };
 
 const display = {

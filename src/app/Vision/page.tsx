@@ -248,49 +248,38 @@ export default function VisionPage() {
         </Column>
       </Column>
 
-      {/* CTA Section */}
-      <Column as="section" style={{ 
-        background: 'linear-gradient(to right, #bb1414, #7828c7)',
-        padding: '5rem 0'
-      }} align="center" gap="l">
-        <Heading as="h2" variant="display-strong-l" style={{ color: 'white' }}>
-          Rejoignez notre vision
-        </Heading>
-        <Text variant="heading-default-l" style={{ 
-          color: 'rgba(255, 255, 255, 0.9)', 
-          textAlign: 'center',
-          maxWidth: '48rem'
-        }}>
-          Ensemble, construisons l'avenir numérique du Maroc et contribuons à l'initiative #MarocDigital2030.
-        </Text>
-        <Flex gap="16" wrap>
-          <Button
-            href="/about"
-            variant="primary"
-            size="l"
-            style={{ 
-              backgroundColor: 'white', 
-              color: '#bb1414',
-              border: 'none'
-            }}
-            arrowIcon
-          >
-            Contactez-nous
-          </Button>
-          <Button
-            href="/work"
-            variant="secondary"
-            size="l"
-            style={{ 
-              backgroundColor: 'transparent', 
-              border: '2px solid white', 
-              color: 'white'
-            }}
-            arrowIcon
-          >
-            Nos services
-          </Button>
-        </Flex>
+      {/* Newsletter CTA Section */}
+      <Column as="section" paddingY="32" horizontal="center">
+        <Card padding="20" border="brand-medium" background="brand-alpha-weak" style={{ maxWidth: 800, margin: '0 auto' }}>
+          <Column gap="20" align="center">
+            <Column gap="12" align="center">
+              <Heading as="h2" variant="display-strong-xs" align="center">
+                Restez Informé de Notre Vision
+              </Heading>
+              <Text variant="body-default-l" onBackground="neutral-weak" align="center">
+                Recevez nos dernières réflexions sur la transformation numérique du Maroc, les innovations technologiques locales, et les opportunités de l'initiative #MarocDigital2030.
+              </Text>
+            </Column>
+            <Flex gap="12" wrap horizontal="center">
+              <Button
+                href="/contact"
+                variant="primary"
+                size="m"
+                arrowIcon
+              >
+                Contactez-nous
+              </Button>
+              <Button
+                href="/work"
+                variant="secondary"
+                size="m"
+                arrowIcon
+              >
+                Nos services
+              </Button>
+            </Flex>
+          </Column>
+        </Card>
       </Column>
     </Column>
   );

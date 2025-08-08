@@ -31,14 +31,14 @@ export default function About() {
       items: [],
     },
     {
-      title: culture.title,
-      display: culture.display,
-      items: culture.experiences.map((experience) => experience.company),
-    },
-    {
       title: about.studies.title,
       display: about.studies.display,
       items: about.studies.institutions.map((institution) => institution.name),
+    },
+    {
+      title: culture.title,
+      display: culture.display,
+      items: culture.experiences.map((experience) => experience.company),
     },
   ];
   return (

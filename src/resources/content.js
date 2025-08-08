@@ -171,11 +171,11 @@ const work = {
   // This is the project listing, not the culture section
 };
 
-const gallery = {
-  path: "/gallery",
-  label: "Gallery",
-  title: `Photo gallery – ${person.name}`,
-  description: `A photo collection by ${person.name}`,
+const contact = {
+  path: "/contact",
+  label: "Contact",
+  title: `Contactez-nous – ${person.name}`,
+  description: `Prêt à transformer votre entreprise ? Parlons de votre projet ensemble.`,
   // Images by https://lorant.one
   // These are placeholder images, replace with your own
   images: [
@@ -222,4 +222,4 @@ const gallery = {
   ],
 };
 
-export { person, social, newsletter, home, about, Vision, work, gallery, culture };
+export { person, social, newsletter, home, about, Vision, work, contact, culture };
