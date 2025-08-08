@@ -180,13 +180,13 @@ const culture = {
   ],
 };
 
-const blog = {
-  path: "/blog",
+const Vision = {
+  path: "/Vision",
   label: "Vision",
   title: "Writing about automation and digital transformation...",
   description: `Read what ${person.name} has been up to recently - insights on business process automation, workflow optimization, and digital transformation strategies`,
-  // Create new blog posts by adding a new .mdx file to app/blog/posts
-  // All posts will be listed on the /blog route
+  // Create new Vision posts by adding a new .mdx file to app/Vision/posts
+  // All posts will be listed on the /Vision route
 };
 
 const work = {
@@ -248,4 +248,4 @@ const gallery = {
   ],
 };
 
-export { person, social, newsletter, home, about, blog, work, gallery, culture };
+export { person, social, newsletter, home, about, Vision, work, gallery, culture };

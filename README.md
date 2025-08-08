@@ -34,9 +34,9 @@ src/app/resources/config
 src/app/resources/content
 ```
 
-**6. Create blog posts / projects**
+**6. Create Vision posts / projects**
 ```
-Add a new .mdx file to src/app/blog/posts or src/app/work/projects
+Add a new .mdx file to src/app/Vision/posts or src/app/work/projects
 ```
 
 # **Documentation**
@@ -59,7 +59,7 @@ Built using Once UI documentation: [docs.once-ui.com](https://docs.once-ui.com/d
 
 ## **Content**
 - Render sections conditionally based on the content file
-- Enable or disable pages for blog, work, gallery and about / CV
+- Enable or disable pages for Vision, work, gallery and about / CV
 - Generate and display social links automatically
 - Set up password protection for URLs
 

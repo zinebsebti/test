@@ -4,7 +4,6 @@ import { Heading, Flex, Text, Button, Avatar, RevealFx, Column, Badge, Row, Meta
 import { home, about, person, newsletter, baseURL, routes } from "@/resources";
 import { Mailchimp, BusinessWorkflow, DigitalizationShowcase } from "@/components";
 import { Projects } from "@/components/work/Projects";
-import { Posts } from "@/components/blog/Posts";
 
 export default function Home() {
   const keyBenefits = [
@@ -140,19 +139,19 @@ export default function Home() {
               Pourquoi nous choisir ?
             </Heading>
             <Flex width="24" height="1" background="brand-strong" />
-            <Text variant="body-default-l" onBackground="neutral-weak" horizontal="center">
+            <Text variant="body-default-l" onBackground="neutral-weak" align="center">
               Digital Data Service offre une solution complète et intégrée pour tous vos besoins de transformation numérique.
             </Text>
           </Column>
 
-          <Grid columns="3" tabletColumns="1" mobileColumns="1" gap="20">
+          <Grid columns="3" gap="20">
             {services.map((service, index) => (
               <RevealFx key={index} translateY="20" delay={1.0 + index * 0.1}>
-                <Card padding="24" border="neutral-medium" background="surface" hover>
+                <Card padding="24" border="neutral-medium" background="surface">
                   <Column gap="16">
                     <Icon 
                       name={service.icon as any} 
-                      size="24" 
+                      size="l" 
                       onBackground="brand-strong" 
                     />
                     <Column gap="8">
@@ -177,7 +176,7 @@ export default function Home() {
               Nos Projets
             </Heading>
             <Flex width="24" height="1" background="brand-strong" />
-            <Text variant="body-default-l" onBackground="neutral-weak" horizontal="center">
+            <Text variant="body-default-l" onBackground="neutral-weak" align="center">
               Découvrez nos réalisations en transformation numérique et automatisation des processus.
             </Text>
           </Column>
@@ -195,10 +194,10 @@ export default function Home() {
         <Card padding="32" border="brand-medium" background="brand-alpha-weak" horizontal="center">
           <Column gap="24" horizontal="center">
             <Column gap="16" horizontal="center">
-              <Heading variant="display-strong-xs" wrap="balance" horizontal="center">
+              <Heading variant="display-strong-xs" wrap="balance" align="center">
                 Prêt à transformer votre entreprise ?
               </Heading>
-              <Text variant="body-default-l" onBackground="neutral-weak" horizontal="center">
+              <Text variant="body-default-l" onBackground="neutral-weak" align="center">
                 Rejoignez les entreprises marocaines qui ont déjà fait le pas vers la transformation numérique.
               </Text>
             </Column>
