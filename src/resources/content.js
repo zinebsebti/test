@@ -34,7 +34,7 @@ const social = [
   {
     name: "LinkedIn",
     icon: "linkedin",
-    link: "https://www.linkedin.com/company/once-ui/",
+    link: "https://www.linkedin.com/company/digital-data-service",
   },
   {
     name: "Threads",
@@ -113,32 +113,6 @@ const culture = {
   display: true, // set to false to hide this section
   title: "Notre Culture d'Entreprise",
   experiences: [
-    {
-      company: "Innovation",
-      roles: [
-        {
-          title: "Nous repoussons constamment les limites technologiques pour offrir des solutions avant-gardistes.",
-          achievements: [
-            <>
-              Notre équipe de recherche et développement travaille en permanence sur les dernières technologies pour anticiper les besoins futurs de nos clients.
-            </>,
-          ],
-        },
-      ],
-    },
-    {
-      company: "Inclusion numérique",
-      roles: [
-        {
-          title: "Rendre le digital accessible à tous, sans distinction de taille d'entreprise ou de secteur.",
-          achievements: [
-            <>
-              Nous croyons que chaque organisation, quelle que soit sa taille, mérite d'avoir accès aux meilleures technologies pour se développer.
-            </>,
-          ],
-        },
-      ],
-    },
     {
       company: "Un environnement de travail inspirant",
       roles: [

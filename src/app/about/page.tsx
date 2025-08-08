@@ -3,6 +3,7 @@ import {
   Button,
   Column,
   Flex,
+  Grid,
   Heading,
   Icon,
   IconButton,
@@ -135,31 +136,24 @@ export default function About() {
             </Text>
             {social.length > 0 && (
               <Flex className={styles.blockAlign} paddingTop="20" paddingBottom="8" gap="8" wrap horizontal="center" fitWidth data-border="rounded">
-                {social.map(
-                  (item) =>
+                {social
+                  .filter((item) => item.name === "LinkedIn")
+                  .map((item) =>
                     item.link && (
-                        <React.Fragment key={item.name}>
-                            <Button
-                                className="s-flex-hide"
-                                key={item.name}
-                                href={item.link}
-                                prefixIcon={item.icon}
-                                label={item.name}
-                                size="s"
-                                weight="default"
-                                variant="secondary"
-                            />
-                            <IconButton
-                                className="s-flex-show"
-                                size="l"
-                                key={`${item.name}-icon`}
-                                href={item.link}
-                                icon={item.icon}
-                                variant="secondary"
-                            />
-                        </React.Fragment>
-                    ),
-                )}
+                      <React.Fragment key={item.name}>
+                        <Button
+                          className="s-flex-hide"
+                          key={item.name}
+                          href={item.link}
+                          prefixIcon={item.icon}
+                          label={item.name}
+                          size="s"
+                          weight="default"
+                          variant="secondary"
+                        />
+                      </React.Fragment>
+                    )
+                  )}
               </Flex>
             )}
           </Column>
@@ -168,6 +162,27 @@ export default function About() {
             <Column textVariant="body-default-l" fillWidth gap="m" marginBottom="xl">
               {about.intro.description}
             </Column>
+          )}
+
+
+          {about.studies.display && (
+            <>
+              <Heading as="h2" id={about.studies.title} variant="display-strong-s" marginBottom="m">
+                {about.studies.title}
+              </Heading>
+              <Column fillWidth gap="l" marginBottom="40">
+                {about.studies.institutions.map((institution, index) => (
+                  <Column key={`${institution.name}-${index}`} fillWidth gap="4">
+                    <Text id={institution.name} variant="heading-strong-l">
+                      {institution.name}
+                    </Text>
+                    <Text variant="heading-default-xs" onBackground="neutral-weak">
+                      {institution.description}
+                    </Text>
+                  </Column>
+                ))}
+              </Column>
+            </>
           )}
 
           {culture.display && (
@@ -238,26 +253,69 @@ export default function About() {
                 <Text variant="body-default-l" align="center" style={{ maxWidth: 600, margin: '0 auto' }}>
                   Nos valeurs se traduisent par des actions concrètes et des résultats mesurables pour nos clients et notre communauté.
                 </Text>
-              </Column>
-            </>
-          )}
-
-          {about.studies.display && (
-            <>
-              <Heading as="h2" id={about.studies.title} variant="display-strong-s" marginBottom="m">
-                {about.studies.title}
-              </Heading>
-              <Column fillWidth gap="l" marginBottom="40">
-                {about.studies.institutions.map((institution, index) => (
-                  <Column key={`${institution.name}-${index}`} fillWidth gap="4">
-                    <Text id={institution.name} variant="heading-strong-l">
-                      {institution.name}
-                    </Text>
-                    <Text variant="heading-default-xs" onBackground="neutral-weak">
-                      {institution.description}
+                
+                {/* Impact Metrics */}
+                <Grid columns="3" gap="24" marginTop="40" fillWidth style={{ maxWidth: 800 }}>
+                  <Column align="center" gap="16">
+                    <div style={{ 
+                      width: 80, 
+                      height: 80, 
+                      background: 'linear-gradient(to right, #bb1414, #7828c7)', 
+                      borderRadius: '50%', 
+                      display: 'flex', 
+                      alignItems: 'center', 
+                      justifyContent: 'center' 
+                    }}>
+                      <Text variant="heading-strong-xl" style={{ color: 'white' }}>95%</Text>
+                    </div>
+                    <Heading as="h3" variant="heading-strong-l" marginBottom="8">
+                      Satisfaction client
+                    </Heading>
+                    <Text variant="body-default-m" align="center" onBackground="neutral-weak">
+                      Nos clients nous font confiance grâce à notre approche centrée sur leurs besoins et notre engagement qualité.
                     </Text>
                   </Column>
-                ))}
+
+                  <Column align="center" gap="16">
+                    <div style={{ 
+                      width: 80, 
+                      height: 80, 
+                      background: 'linear-gradient(to right, #bb1414, #7828c7)', 
+                      borderRadius: '50%', 
+                      display: 'flex', 
+                      alignItems: 'center', 
+                      justifyContent: 'center' 
+                    }}>
+                      <Text variant="heading-strong-xl" style={{ color: 'white' }}>100+</Text>
+                    </div>
+                    <Heading as="h3" variant="heading-strong-l" marginBottom="8">
+                      Projets réalisés
+                    </Heading>
+                    <Text variant="body-default-m" align="center" onBackground="neutral-weak">
+                      Chaque projet est une opportunité de mettre en pratique nos valeurs et de créer de la valeur pour nos clients.
+                    </Text>
+                  </Column>
+
+                  <Column align="center" gap="16">
+                    <div style={{ 
+                      width: 80, 
+                      height: 80, 
+                      background: 'linear-gradient(to right, #bb1414, #7828c7)', 
+                      borderRadius: '50%', 
+                      display: 'flex', 
+                      alignItems: 'center', 
+                      justifyContent: 'center' 
+                    }}>
+                      <Text variant="heading-strong-xl" style={{ color: 'white' }}>24/7</Text>
+                    </div>
+                    <Heading as="h3" variant="heading-strong-l" marginBottom="8">
+                      Support disponible
+                    </Heading>
+                    <Text variant="body-default-m" align="center" onBackground="neutral-weak">
+                      Notre engagement envers la proximité client se traduit par un support technique disponible en permanence.
+                    </Text>
+                  </Column>
+                </Grid>
               </Column>
             </>
           )}
